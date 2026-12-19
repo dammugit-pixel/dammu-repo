@@ -1,0 +1,16 @@
+{
+	"name": "qtdatafactorypujith",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "c852fb1e-5af3-4c9a-90cb-580ce02be7e5",
+		"tenantId": "06ada3f1-5fde-4ca6-9a32-05b7d998b470"
+	}
+}
